@@ -33,7 +33,6 @@
 
 **AI Systems** — LLM Agents · RAG · Agent Evaluation · MCP · Embeddings · Vector Search
 <p>
-  <img src="https://img.shields.io/badge/LangFuse-000000?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
